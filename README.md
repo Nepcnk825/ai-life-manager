@@ -169,4 +169,4 @@ python main.py travel    # 旅行规划
 
 ## 八、GitHub 仓库
 
-> https://github.com/Stellaris1107/ai-life-manager
+> https://github.com/Nepcnk825/ai-life-manager
