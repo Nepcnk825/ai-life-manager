@@ -1,0 +1,34 @@
+{
+  "test_cases": [
+    {
+      "id": "exp_001",
+      "name": "自然语言一句话记账",
+      "input": "今天午饭花了25",
+      "expected_behavior": "自动识别：餐饮-午饭 ¥25.00，标记为'想要'",
+      "expected_fields": ["amount", "category", "item", "necessity"]
+    },
+    {
+      "id": "exp_002",
+      "name": "AA聚餐分账完整流程",
+      "input": "创建账单 火锅 380 我",
+      "expected_behavior": "创建账单BILL-XXXX，总金额380，付款人为'我'"
+    },
+    {
+      "id": "exp_003",
+      "name": "月度消费诊断报告",
+      "input": "月报 2026-07",
+      "expected_behavior": "生成包含分类统计、必要/想要/冲动比例、省钱建议的月度报告"
+    },
+    {
+      "id": "exp_004",
+      "name": "设置预算并检查",
+      "input": "设置餐饮预算1500",
+      "expected_behavior": "确认预算设置成功，显示格式化的金额"
+    }
+  ],
+  "sample_expenses": [
+    {"id": "abc12345", "date": "2026-07-16", "amount": 25, "category": "餐饮", "item": "午饭", "necessity": "必要", "raw": "今天午饭花了25"},
+    {"id": "def67890", "date": "2026-07-15", "amount": 99, "category": "购物", "item": "T恤", "necessity": "想要", "raw": "买了一件T恤99"},
+    {"id": "ghi11121", "date": "2026-07-15", "amount": 28, "category": "交通", "item": "打车", "necessity": "必要", "raw": "打车去火车站28块"}
+  ]
+}

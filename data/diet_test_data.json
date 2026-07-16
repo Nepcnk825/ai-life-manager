@@ -1,0 +1,37 @@
+{
+  "test_cases": [
+    {
+      "id": "diet_001",
+      "name": "减脂学生食堂午餐推荐",
+      "profile": {"height": 170, "weight": 65, "goal": "fat_loss", "budget": 25, "restrictions": "不吃辣"},
+      "input": "recommend canteen",
+      "expected_behavior": "返回2-3种食堂方案，热量在500-550kcal，预算不超25元"
+    },
+    {
+      "id": "diet_002",
+      "name": "记录一餐并获取营养分析",
+      "profile": {"height": 165, "weight": 55, "goal": "maintain", "budget": 30, "restrictions": "无"},
+      "input": "log 一碗牛肉面加一个煎蛋",
+      "expected_behavior": "记录成功，返回热量/蛋白质/碳水/脂肪分析，给出营养评分"
+    },
+    {
+      "id": "diet_003",
+      "name": "空饮食记录时的评估提示",
+      "profile": {"height": 175, "weight": 70, "goal": "muscle_gain", "budget": 40, "restrictions": "乳糖不耐"},
+      "input": "evaluate",
+      "expected_behavior": "提示'还没有饮食记录'"
+    },
+    {
+      "id": "diet_004",
+      "name": "获取今日健康小贴士",
+      "profile": {"height": 160, "weight": 50, "goal": "fat_loss", "budget": 20, "restrictions": "素食"},
+      "input": "tip",
+      "expected_behavior": "返回1-2句实用健康建议，适合学生场景"
+    }
+  ],
+  "sample_meal_records": [
+    {"id": "M001", "description": "食堂：番茄炒蛋+炒青菜+杂粮饭（小碗）", "date": "2026-07-16", "nutrition": {"calories": 520, "protein": 22, "carbs": 68, "fat": 18, "score": 85}},
+    {"id": "M002", "description": "外卖：鸡胸肉沙拉+全麦面包", "date": "2026-07-16", "nutrition": {"calories": 380, "protein": 35, "carbs": 40, "fat": 12, "score": 90}},
+    {"id": "M003", "description": "加餐：一个苹果+一杯酸奶", "date": "2026-07-16", "nutrition": {"calories": 180, "protein": 8, "carbs": 30, "fat": 3, "score": 75}}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "test_cases": [
+    {
+      "id": "wrd_001",
+      "name": "录入衣服到衣橱",
+      "input": "add → 白色纯棉T恤 / 上衣 / 白色 / 纯棉 / 简约",
+      "expected_behavior": "成功录入，返回衣服ID和详情"
+    },
+    {
+      "id": "wrd_002",
+      "name": "获取搭配方案",
+      "input": "outfit → 面试 / 晴25°C / 正式",
+      "expected_behavior": "基于已有衣橱推荐3套搭配方案，每套有搭配理由"
+    },
+    {
+      "id": "wrd_003",
+      "name": "购物建议分析",
+      "input": "shop → 想买一件秋冬外套",
+      "expected_behavior": "分析现有衣橱后给出：是否需要买、推荐买什么、如何搭配"
+    },
+    {
+      "id": "wrd_004",
+      "name": "空衣橱时请求搭配",
+      "input": "outfit → 约会 / 晴22°C",
+      "expected_behavior": "提示'衣橱还是空的，先录入一些衣服'"
+    }
+  ],
+  "sample_wardrobe": [
+    {"id": 1, "name": "白色纯棉T恤", "category": "上衣", "color": "白色", "material": "纯棉", "style": "简约"},
+    {"id": 2, "name": "黑色西裤", "category": "下装", "color": "黑色", "material": "涤纶", "style": "正式"},
+    {"id": 3, "name": "蓝色牛仔外套", "category": "外套", "color": "蓝色", "material": "牛仔", "style": "休闲"},
+    {"id": 4, "name": "白色帆布鞋", "category": "鞋子", "color": "白色", "material": "帆布", "style": "休闲"},
+    {"id": 5, "name": "黑色皮鞋", "category": "鞋子", "color": "黑色", "material": "皮革", "style": "正式"},
+    {"id": 6, "name": "灰色卫衣", "category": "上衣", "color": "灰色", "material": "棉", "style": "运动"}
+  ]
+}

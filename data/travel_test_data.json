@@ -1,0 +1,36 @@
+{
+  "test_cases": [
+    {
+      "id": "trv_001",
+      "name": "创建旅行计划",
+      "input": "新建 → 大理 / 4天 / 3000元 / 爱吃爱逛",
+      "expected_behavior": "创建成功，返回trip_id，保存基本信息"
+    },
+    {
+      "id": "trv_002",
+      "name": "生成每日行程",
+      "input": "选择行程生成（基于已创建的旅行计划）",
+      "expected_behavior": "返回JSON格式的每日行程（上午/下午/晚上），包含地点、活动、预估费用"
+    },
+    {
+      "id": "trv_003",
+      "name": "查询目的地贴士",
+      "input": "tips → 成都",
+      "expected_behavior": "返回风俗禁忌、安全提醒、美食推荐等分类贴士"
+    },
+    {
+      "id": "trv_004",
+      "name": "生成出发前准备清单",
+      "input": "选择出发前准备（基于已创建的旅行计划）",
+      "expected_behavior": "返回分类清单：证件类、穿搭建议、药品、电子设备"
+    }
+  ],
+  "sample_trip": {
+    "trip_id": "trip_20260716_abc123",
+    "destination": "大理",
+    "days": 4,
+    "budget": 3000,
+    "preferences": "爱吃爱逛不赶行程",
+    "created_at": "2026-07-16T10:00:00"
+  }
+}
